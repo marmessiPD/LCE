@@ -22,13 +22,13 @@ LICENSE = "Apache-2.0"
 DOWNLOAD_URL = "https://github.com/LocalCascadeEnsemble/LCE"
 VERSION = __version__
 INSTALL_REQUIRES = [
-    "catboost==1.1.1",
-    "hyperopt==0.2.7",
-    "lightgbm==3.3.5",
-    "numpy==1.23.3",
-    "pandas==1.5.0",
-    "scikit-learn==1.1.2",
-    "xgboost==1.6.2",
+    "catboost",
+    "hyperopt",
+    "lightgbm",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "xgboost",
 ]
 PROJECT_URLS = {
     "Documentation": "https://lce.readthedocs.io/en/latest/",
